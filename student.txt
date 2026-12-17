@@ -6,3 +6,4 @@ Experiment:Repository history audit
 Purpose:Track and audit repository changes
 Add laboratory status
 Add laboratory report
+Add laboratory file format
